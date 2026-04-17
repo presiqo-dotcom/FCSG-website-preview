@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>First Choice Service Group | Cleaning, Construction & Equipment Leasing in Northeast Ohio</title>
+  <meta
+    name="description"
+    content="First Choice Service Group provides cleaning, construction support, and equipment leasing services across Northeast Ohio, including Cleveland, Akron, Canton, Parma, and surrounding areas."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="favicon.png" />
+
+  <style>
+    :root {
+      --navy: #102033;
+      --navy-dark: #0b1725;
+      --blue: #1d4f91;
+      --blue-hover: #163f74;
+      --text: #1f2937;
+      --muted: #5b6470;
+      --light: #f3f4f6;
+      --light-2: #eef1f4;
+      --white: #ffffff;
+      --border: #d9dee5;
+      --border-strong: #cfd6de;
+      --footer-bg: #0f1b2a;
+      --footer-text: rgba(255,255,255,0.78);
+      --shadow-sm: 0 8px 20px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 18px 40px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 24px 50px rgba(15, 23, 42, 0.10);
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --radius-sm: 14px;
+      --container: 1180px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Montserrat", sans-serif;
+      color: var(--text);
+      background: linear-gradient(to bottom, #f8f9fb 0%, #f1f3f6 100%);
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(var(--container), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .icon {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    /* HEADER */
+    .site-header {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1180px, calc(100% - 24px));
+      z-index: 1000;
+    }
+
+    .nav-shell {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 14px 18px;
+      border-radius: 999px;
+      background: rgba(16, 32, 51, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-text span {
+      display: block;
+      margin-top: 2px;
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.72);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .nav-links a {
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 999px;
+      transition: background 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: var(--navy);
+      font-weight: 700;
+      white-space: nowrap;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--navy-dark);
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-media img,
+    .hero-media video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to right, rgba(11, 23, 37, 0.72) 0%, rgba(11, 23, 37, 0.48) 45%, rgba(11, 23, 37, 0.58) 100%),
+        linear-gradient(to top, rgba(11, 23, 37, 0.38), rgba(11, 23, 37, 0.38));
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: min(var(--container), calc(100% - 32px));
+      margin: 0 auto;
+      padding: 150px 0 90px;
+      display: grid;
+      grid-template-columns: minmax(0, 760px) 360px;
+      justify-content: space-between;
+      align-items: end;
+      gap: 32px;
+    }
+
+    .hero-copy {
+      color: #ffffff;
+      max-width: 760px;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      margin-bottom: 16px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.12);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(2.6rem, 6vw, 5.1rem);
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+      margin-bottom: 18px;
+      max-width: 760px;
+    }
+
+    .hero-copy p {
+      max-width: 680px;
+      font-size: clamp(1rem, 1.6vw, 1.12rem);
+      line-height: 1.75;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: 0.2s ease;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: var(--navy);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .hero-panel {
+      background: rgba(255, 255, 255, 0.97);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.18);
+      align-self: end;
+    }
+
+    .hero-panel h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .hero-panel p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .hero-panel-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .hero-panel-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: linear-gradient(to bottom, #ffffff 0%, #f8fafc 100%);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-panel-item .icon-wrap {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: #edf3f9;
+      color: var(--blue);
+      flex-shrink: 0;
+    }
+
+    .hero-panel-item strong {
+      display: block;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .hero-panel-item span {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 84px 0;
+      position: relative;
+    }
+
+    .section + .section {
+      margin-top: -1px;
+    }
+
+    .section-light {
+      background: linear-gradient(to bottom, #eef2f6 0%, #f5f7fa 100%);
+      border-top: 1px solid rgba(16, 32, 51, 0.04);
+      border-bottom: 1px solid rgba(16, 32, 51, 0.04);
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 42px;
+    }
+
+    .section-heading .label {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.08;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .section-heading p {
+      margin-top: 14px;
+      font-size: 1rem;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .service-card,
+    .about-card,
+    .why-panel,
+    .contact-panel,
+    .contact-card,
+    .faq-item {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card {
+      padding: 30px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: #c3ccd6;
+    }
+
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      background: linear-gradient(to bottom, #edf3f9 0%, #dfe9f4 100%);
+      color: var(--blue);
+      border: 1px solid #d4deea;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.85);
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 0.96rem;
+      margin-bottom: 16px;
+    }
+
+    .service-card ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .service-card li {
+      position: relative;
+      padding-left: 18px;
+      color: var(--text);
+      font-size: 0.93rem;
+      line-height: 1.6;
+    }
+
+    .service-card li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--blue);
+    }
+
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .about-card {
+      padding: 34px;
+    }
+
+    .about-card h3 {
+      color: var(--navy);
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .about-card p {
+      color: var(--muted);
+      line-height: 1.85;
+      font-size: 0.97rem;
+      margin-bottom: 16px;
+    }
+
+    .about-points {
+      display: grid;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .about-point {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      background: linear-gradient(to bottom, #ffffff 0%, #f8fafc 100%);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .about-point .icon-wrap {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: #edf3f9;
+      color: var(--blue);
+      flex-shrink: 0;
+    }
+
+    .about-point strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 5px;
+      font-size: 0.98rem;
+    }
+
+    .about-point span {
+      display: block;
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 0.93rem;
+    }
+
+    /* WHY / CONTACT SPLIT */
+    .why-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .why-panel,
+    .contact-panel {
+      padding: 34px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .panel-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    .why-panel h2,
+    .contact-panel h2 {
+      font-size: clamp(1.9rem, 3vw, 2.5rem);
+      line-height: 1.1;
+      color: var(--navy);
+      margin-bottom: 16px;
+      font-weight: 800;
+    }
+
+    .why-panel > p,
+    .contact-panel > p {
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .why-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .why-item,
+    .contact-info div {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      background: linear-gradient(to bottom, #ffffff 0%, #f8fafc 100%);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .why-item strong {
+      display: block;
+      color: var(--navy);
+      font-size: 1rem;
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+
+    .why-item p {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 0.94rem;
+    }
+
+    .contact-info {
+      display: grid;
+      gap: 14px;
+    }
+
+    .contact-info strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+
+    .contact-info p,
+    .contact-info a {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 0.95rem;
+    }
+
+    /* SERVICE AREA */
+    .area-card {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-lg);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .area-card h3 {
+      font-size: clamp(1.5rem, 2.4vw, 2rem);
+      line-height: 1.1;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .area-card p {
+      color: rgba(255,255,255,0.82);
+      line-height: 1.8;
+      max-width: 760px;
+    }
+
+    .area-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .area-tags span {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      gap: 16px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      padding: 24px;
+    }
+
+    .faq-item h3 {
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+
+    /* CTA */
+    .cta-strip {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 22px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .cta-strip h3 {
+      font-size: clamp(1.4rem, 2.3vw, 2rem);
+      line-height: 1.1;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .cta-strip p {
+      color: rgba(255, 255, 255, 0.82);
+      line-height: 1.8;
+      max-width: 700px;
+    }
+
+    .cta-strip .btn-primary {
+      background: #ffffff;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+
+    /* CONTACT */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .contact-card {
+      padding: 30px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .contact-card h3 {
+      font-size: 1.28rem;
+      color: var(--navy);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .contact-card p,
+    .contact-card a {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 0.96rem;
+    }
+
+    .quote-form {
+      display: grid;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .quote-form input,
+    .quote-form textarea,
+    .quote-form select {
+      width: 100%;
+      font: inherit;
+      border: 1px solid #d3d9e1;
+      border-radius: 12px;
+      padding: 15px 16px;
+      background: #ffffff;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+      box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.02);
+    }
+
+    .quote-form input::placeholder,
+    .quote-form textarea::placeholder {
+      color: #8a94a3;
+    }
+
+    .quote-form input:focus,
+    .quote-form textarea:focus,
+    .quote-form select:focus {
+      border-color: #aebdcd;
+      box-shadow: 0 0 0 4px rgba(29, 79, 145, 0.08);
+      transform: translateY(-1px);
+    }
+
+    .quote-form textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      border: none;
+      cursor: pointer;
+      background: var(--blue);
+      color: #ffffff;
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      transition: background 0.2s ease, transform 0.2s ease;
+      box-shadow: 0 10px 20px rgba(29, 79, 145, 0.18);
+    }
+
+    .submit-btn:hover {
+      background: var(--blue-hover);
+      transform: translateY(-1px);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: var(--footer-bg);
+      padding: 42px 0 56px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .footer-brand strong {
+      display: block;
+      color: #ffffff;
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .footer-brand p {
+      max-width: 520px;
+      color: var(--footer-text);
+      line-height: 1.8;
+      font-size: 0.94rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .footer-links a:hover {
+      opacity: 0.8;
+    }
+
+    .footer-shell {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding-top: 28px;
+      color: var(--footer-text);
+      font-size: 0.92rem;
+    }
+
+    .footer-shell a {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .footer-shell a:hover {
+      opacity: 0.8;
+    }
+
+    /* MOBILE CTA */
+    .mobile-cta {
+      display: none;
+    }
+
+    /* REVEAL */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1100px) {
+      .hero-inner,
+      .services-grid,
+      .about-grid,
+      .why-wrap,
+      .contact-grid,
+      .area-card {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-inner {
+        align-items: end;
+      }
+
+      .hero-panel {
+        max-width: 520px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .site-header {
+        top: 12px;
+      }
+
+      .nav-shell {
+        border-radius: 28px;
+        padding: 14px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+      }
+
+      .hero-inner {
+        padding-top: 160px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container,
+      .hero-inner {
+        width: min(100% - 20px, var(--container));
+      }
+
+      .hero {
+        min-height: 100svh;
+      }
+
+      .hero-copy h1 {
+        font-size: clamp(2.2rem, 11vw, 4rem);
+      }
+
+      .hero-actions,
+      .cta-strip {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn-primary,
+      .btn-secondary,
+      .nav-cta,
+      .submit-btn {
+        width: 100%;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .why-panel,
+      .contact-panel,
+      .service-card,
+      .contact-card,
+      .hero-panel,
+      .about-card,
+      .faq-item {
+        padding: 22px;
+      }
+
+      .brand-text span {
+        display: none;
+      }
+
+      .mobile-cta {
+        position: fixed;
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        display: block;
+        z-index: 999;
+      }
+
+      .mobile-cta a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 54px;
+        border-radius: 999px;
+        background: var(--blue);
+        color: #ffffff;
+        font-weight: 700;
+        box-shadow: 0 16px 30px rgba(29, 79, 145, 0.28);
+      }
+
+      body {
+        padding-bottom: 84px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a href="#top" class="brand">
+        <img src="white-logo-fcsg.png" alt="First Choice Service Group Logo" class="brand-logo" />
+        <div class="brand-text">
+          <strong>First Choice Service Group</strong>
+          <span>Cleaning • Construction • Leasing</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="nav-cta">Request a Quote</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="hero.png" alt="First Choice Service Group hero background" />
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-copy reveal active">
+          <div class="hero-kicker">Serving Northeast Ohio</div>
+          <h1>Your First Choice for Property & Jobsite Services</h1>
+          <p>
+            First Choice Service Group provides dependable cleaning, construction support,
+            and equipment leasing services across Northeast Ohio, including Cleveland, Akron,
+            Canton, Parma, and surrounding areas.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary">Get a Free Quote</a>
+            <a href="#services" class="btn-secondary">Explore Services</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal active">
+          <h3>Professional Service Solutions</h3>
+          <p>
+            One company built to support residential, commercial, and project-based service needs.
+          </p>
+
+          <div class="hero-panel-list">
+            <div class="hero-panel-item">
+              <div class="icon-wrap">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V8l7-5 7 5v13"></path>
+                  <path d="M9 21v-6h6v6"></path>
+                </svg>
+              </div>
+              <div>
+                <strong>Cleaning Services</strong>
+                <span>Residential and commercial cleaning with a focus on consistency and professionalism.</span>
+              </div>
+            </div>
+
+            <div class="hero-panel-item">
+              <div class="icon-wrap">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M14 6l4 4"></path>
+                  <path d="M5 19l4-1 9-9-3-3-9 9-1 4z"></path>
+                </svg>
+              </div>
+              <div>
+                <strong>Construction Support</strong>
+                <span>Reliable support services that help keep projects moving and organized.</span>
+              </div>
+            </div>
+
+            <div class="hero-panel-item">
+              <div class="icon-wrap">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <rect x="3" y="7" width="13" height="8" rx="2"></rect>
+                  <path d="M16 10h2l3 3v2h-5"></path>
+                  <circle cx="7.5" cy="17.5" r="1.5"></circle>
+                  <circle cx="17.5" cy="17.5" r="1.5"></circle>
+                </svg>
+              </div>
+              <div>
+                <strong>Equipment Leasing</strong>
+                <span>Practical equipment solutions for businesses and jobsite needs.</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-light" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="label">What We Do</div>
+          <h2>Services Built Around Real Client Needs</h2>
+          <p>
+            We offer dependable service solutions for homes, commercial properties,
+            worksites, and growing businesses that need a reliable team they can call first.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M4 20h16"></path>
+                <path d="M7 20V10l5-4 5 4v10"></path>
+                <path d="M9 20v-4h6v4"></path>
+              </svg>
+            </div>
+            <h3>Cleaning Services</h3>
+            <p>
+              Professional residential and commercial cleaning tailored to keep spaces clean,
+              presentable, and ready for everyday use.
+            </p>
+            <ul>
+              <li>Residential cleaning</li>
+              <li>Commercial cleaning</li>
+              <li>Move-in / move-out cleaning</li>
+              <li>Routine service scheduling</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M14 6l4 4"></path>
+                <path d="M5 19l4-1 9-9-3-3-9 9-1 4z"></path>
+              </svg>
+            </div>
+            <h3>Construction Services</h3>
+            <p>
+              Construction-related support focused on communication, professionalism,
+              and helping the job get handled the right way.
+            </p>
+            <ul>
+              <li>General service support</li>
+              <li>Project assistance</li>
+              <li>Site-ready solutions</li>
+              <li>Dependable scheduling</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="7" width="13" height="8" rx="2"></rect>
+                <path d="M16 10h2l3 3v2h-5"></path>
+                <circle cx="7.5" cy="17.5" r="1.5"></circle>
+                <circle cx="17.5" cy="17.5" r="1.5"></circle>
+              </svg>
+            </div>
+            <h3>Equipment Leasing</h3>
+            <p>
+              Flexible equipment options for clients and businesses that need practical
+              solutions without unnecessary complications.
+            </p>
+            <ul>
+              <li>Short-term equipment access</li>
+              <li>Business support solutions</li>
+              <li>Project-based availability</li>
+              <li>Reliable service coordination</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="label">About Us</div>
+          <h2>A Company Built Around Reliability, Professionalism, and Real Service</h2>
+          <p>
+            First Choice Service Group was built to provide dependable support across multiple service needs
+            without making the process complicated for the client.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>Who We Are</h3>
+            <p>
+              First Choice Service Group is a Northeast Ohio service company focused on delivering
+              dependable solutions across cleaning, construction support, and equipment leasing.
+              We are building our company around one simple idea: clients should be able to call one
+              trusted company first when they need work handled professionally.
+            </p>
+            <p>
+              We understand that clients are not just looking for a service. They are looking for a company
+              that shows up on time, communicates clearly, takes the job seriously, and represents itself well.
+              That is the standard we aim to bring to every project, whether it is a residential service request,
+              a commercial need, or a larger project-related support job.
+            </p>
+            <p>
+              Our goal is to keep growing across Northeast Ohio while staying focused on quality, professionalism,
+              and service that makes life easier for the people and businesses we work with.
+            </p>
+          </div>
+
+          <div class="about-card reveal">
+            <h3>What We Stand For</h3>
+            <div class="about-points">
+              <div class="about-point">
+                <div class="icon-wrap">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M20 6L9 17l-5-5"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Professional Presentation</strong>
+                  <span>We believe the way a company looks, communicates, and delivers matters from the very first contact.</span>
+                </div>
+              </div>
+
+              <div class="about-point">
+                <div class="icon-wrap">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M12 3v18"></path>
+                    <path d="M3 12h18"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Multi-Service Flexibility</strong>
+                  <span>We are structured to serve more than one type of client need without losing consistency.</span>
+                </div>
+              </div>
+
+              <div class="about-point">
+                <div class="icon-wrap">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M4 20V10"></path>
+                    <path d="M10 20V4"></path>
+                    <path d="M16 20v-7"></path>
+                    <path d="M22 20v-11"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Long-Term Growth</strong>
+                  <span>We are building a company that can continue expanding while maintaining a strong service standard.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="area-card reveal">
+          <div>
+            <h3>Proudly Serving Northeast Ohio</h3>
+            <p>
+              First Choice Service Group serves clients throughout Northeast Ohio, including Cleveland,
+              Akron, Canton, Parma, and nearby surrounding cities. If you are close to those areas,
+              reach out and we can let you know if we can help with your service needs.
+            </p>
+            <div class="area-tags">
+              <span>Cleveland</span>
+              <span>Parma</span>
+              <span>Akron</span>
+              <span>Canton</span>
+              <span>Northeast Ohio</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary">Check Availability</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="why-wrap">
+          <div class="why-panel reveal">
+            <div class="panel-kicker">Why Choose Us</div>
+            <h2>A Dependable Name You Can Call First</h2>
+            <p>
+              First Choice Service Group is built around reliability, professional presentation,
+              and real service value. Our goal is simple: show up right, do the work right,
+              and make the process easier for every client we serve.
+            </p>
+
+            <div class="why-list">
+              <div class="why-item">
+                <strong>Professional First Impression</strong>
+                <p>We believe the way a company looks, communicates, and delivers matters from the first contact.</p>
+              </div>
+              <div class="why-item">
+                <strong>Multi-Service Flexibility</strong>
+                <p>From cleaning to project support and leasing needs, we’re structured to serve more than one type of client need.</p>
+              </div>
+              <div class="why-item">
+                <strong>Built for Long-Term Growth</strong>
+                <p>Our company is designed to grow across multiple service categories without losing professionalism.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-panel reveal">
+            <div class="panel-kicker">Fast Contact</div>
+            <h2>Ready to Talk About Your Project?</h2>
+            <p>
+              Whether you need recurring service, one-time support, or help coordinating a larger service need,
+              we’re ready to hear what you need and point you in the right direction.
+            </p>
+
+            <div class="contact-info">
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:contact@firstchoiceservicegroup.com">contact@firstchoiceservicegroup.com</a>
+              </div>
+              <div>
+                <strong>Alternate Email</strong>
+                <a href="mailto:info@firstchoiceservicegroup.com">info@firstchoiceservicegroup.com</a>
+              </div>
+              <div>
+                <strong>Service Area</strong>
+                <p>Northeast Ohio, including Cleveland, Akron, Canton, Parma, and nearby cities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="faq">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="label">Frequently Asked Questions</div>
+          <h2>Answers to Common Questions</h2>
+          <p>
+            Here are a few of the questions clients may have before reaching out.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item reveal">
+            <h3>What areas do you serve?</h3>
+            <p>
+              We serve Northeast Ohio, including Cleveland, Akron, Canton, Parma, and surrounding cities nearby.
+            </p>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>Do you offer both residential and commercial services?</h3>
+            <p>
+              Yes. We work with residential clients as well as commercial and project-based service needs depending on the request.
+            </p>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>Can I request a one-time service?</h3>
+            <p>
+              Yes. You can contact us for one-time work, recurring service, or project-based support.
+            </p>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>Do you provide free quotes?</h3>
+            <p>
+              Yes. You can use the quote form on this site and we will review your request and follow up with you.
+            </p>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>What kinds of services can I contact you about?</h3>
+            <p>
+              You can contact us about cleaning services, construction-related support, equipment leasing, or related service needs.
+            </p>
+          </div>
+
+          <div class="faq-item reveal">
+            <h3>How can I get in touch fastest?</h3>
+            <p>
+              The fastest way is to submit the quote form or email us directly at contact@firstchoiceservicegroup.com.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="cta-strip reveal">
+          <div>
+            <h3>Need dependable service support from a company you can trust?</h3>
+            <p>
+              First Choice Service Group provides reliable support across cleaning,
+              construction-related services, and equipment leasing needs.
+            </p>
+          </div>
+          <a href="#contact" class="btn-primary">Start Your Request</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="label">Contact Us</div>
+          <h2>Request a Quote</h2>
+          <p>
+            Tell us what you need and we will get back to you as soon as possible.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3>Business Information</h3>
+            <p>
+              First Choice Service Group provides multi-service support with a focus on reliability,
+              communication, and professional presentation.
+            </p>
+
+            <div class="contact-info">
+              <div>
+                <strong>Primary Email</strong>
+                <a href="mailto:contact@firstchoiceservicegroup.com">contact@firstchoiceservicegroup.com</a>
+              </div>
+              <div>
+                <strong>Secondary Email</strong>
+                <a href="mailto:info@firstchoiceservicegroup.com">info@firstchoiceservicegroup.com</a>
+              </div>
+              <div>
+                <strong>Service Area</strong>
+                <p>Northeast Ohio including Cleveland, Akron, Canton, Parma, and nearby cities</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <h3>Quick Quote Form</h3>
+
+            <form
+              class="quote-form"
+              action="https://formspree.io/f/xeevggoj"
+              method="POST"
+            >
+              <div class="form-row">
+                <input type="text" name="name" placeholder="Full Name" required />
+                <input type="email" name="email" placeholder="Email Address" required />
+              </div>
+
+              <div class="form-row">
+                <input type="tel" name="phone" placeholder="Phone Number" />
+                <select name="service">
+                  <option value="">Select Service</option>
+                  <option value="cleaning">Cleaning Services</option>
+                  <option value="construction">Construction Services</option>
+                  <option value="equipment">Equipment Leasing</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <textarea name="message" placeholder="Tell us about the service you need..." required></textarea>
+
+              <input type="hidden" name="_subject" value="New Quote Request - First Choice Service Group" />
+              <input type="hidden" name="_next" value="https://firstchoiceservicegroup.com/thank-you.html" />
+
+              <button type="submit" class="submit-btn">Submit Request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <strong>First Choice Service Group</strong>
+          <p>
+            Professional cleaning, construction support, and equipment leasing services for clients across Northeast Ohio.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+
+      <div class="footer-shell">
+        <div>© 2026 First Choice Service Group. All rights reserved.</div>
+        <div>
+          Created By:
+          <a href="https://presiqo.com" target="_blank" rel="noopener noreferrer">Presiqo</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta">
+    <a href="#contact">Request a Quote</a>
+  </div>
+
+  <script>
+    const reveals = document.querySelectorAll(".reveal");
+
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.9;
+
+      reveals.forEach((item) => {
+        const rect = item.getBoundingClientRect();
+        if (rect.top < triggerBottom) {
+          item.classList.add("active");
+        }
+      });
+    };
+
+    window.addEventListener("scroll", revealOnScroll);
+    window.addEventListener("load", revealOnScroll);
+  </script>
+</body>
+</html>
